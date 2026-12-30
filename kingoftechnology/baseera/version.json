@@ -1,0 +1,9 @@
+{
+ "app": "baseera",
+ "versionCode": 119,
+ "versionName": "1.0.8",
+ "apk": "https://ahmed1anoo.github.io/kingoftechnology/baseera/Baseera-1.0.8.apk",
+ "size": 26176298,
+ "sha256": "18cf79adc6ff25cfde8e24ee3394ca9638a25be30f1b29a1898873736aed7356",
+ "notes": "زرارين توقيت جديدين: تأخير نطق اللمس، وتأخير التفعيل بعد الدبل تاب بسبع درجات"
+}
