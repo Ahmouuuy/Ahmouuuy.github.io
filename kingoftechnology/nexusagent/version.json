@@ -1,0 +1,10 @@
+{
+  "app": "nexusagent",
+  "versionCode": 75,
+  "versionName": "3.1",
+  "apkUrl": "https://ahmed1anoo.github.io/kingoftechnology/nexusagent/AnooSmartChat-3.1.apk",
+  "size": 8870202,
+  "sha256": "a4902cd99d3667eace6d4f35e57e0e5ad79db8f1df3d5aa73867517b878df022",
+  "beta": true,
+  "notes": "التطبيق بقى بيسأل عن التحديث من العنوان الجديد بعد تغيير اسم حساب جيت هاب. التوقيع اتغير، فالنسخة دي بتتثبت بعد ما تمسح القديمة."
+}
